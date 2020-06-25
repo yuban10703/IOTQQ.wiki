@@ -1,1 +1,4 @@
-Welcome to the IOTQQ wiki!
+欢迎阅读 IOTQQ Wiki！ Wiki 记录了可能遇到的情况、使用方法、安装指南等等。 如果您希望了解 IOTQQ 的使用方法，尤其是安装、配置以及使用方面，那么您就需要阅读本 Wiki。
+
+
+
