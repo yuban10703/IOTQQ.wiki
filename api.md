@@ -32,7 +32,7 @@ api不能频繁访问(大于一秒一次),不然会返回错误...
 
 ### 发送文字消息
 
-http://127.0.0.1:8888/v1/LuaApiCaller
+URL:  http://127.0.0.1:8888/v1/LuaApiCaller
 
 ##### 请求信息:
 
@@ -62,7 +62,7 @@ json:
 
 ### 发送图片消息
 
-http://127.0.0.1:8888/v1/LuaApiCaller
+URL:  http://127.0.0.1:8888/v1/LuaApiCaller
 
 ##### 请求信息:
 
