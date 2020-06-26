@@ -115,7 +115,8 @@ json:
   "atUser":0,  
   "picUrl":"",  #图片的url,iotqq会自动加Referer
   "picBase64Buf":"",  #base64后的图片
-  "fileMd5":""  #图片MD5,不建议使用,MD5会过期
+  "fileMd5":"",  #图片MD5,不建议使用,MD5会过期
+  "flashPic":true #闪照:仅群聊可用
 }
 ```
 
