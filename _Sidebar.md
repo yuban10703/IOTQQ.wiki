@@ -12,6 +12,6 @@
 
 ## 其他
 
-- **相关文章**
-- **相关项目**
+- **[相关文章](https://github.com/yuban10703/IOTQQ/wiki/%E7%9B%B8%E5%85%B3%E6%96%87%E7%AB%A0)**
+- **[相关项目](https://github.com/yuban10703/IOTQQ/wiki/%E7%9B%B8%E5%85%B3%E9%A1%B9%E7%9B%AE)**
 
