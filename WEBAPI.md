@@ -120,9 +120,9 @@ json:
 }
 ```
 
-ps:
+**ps:**
 
-picUrl,picBase64Buf,fileMd5,三选一,不能同时发
+**picUrl 和picBase64Buf 二选一 优先处理fileMd5字段**
 
 ------
 
