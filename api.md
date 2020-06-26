@@ -22,7 +22,7 @@ api不能频繁访问(大于一秒一次),不然会返回错误...
 
 可以用浏览器插件[Talend API Tester - Free Edition](https://chrome.google.com/webstore/detail/talend-api-tester-free-ed/aejoelaoggembcahagimdiliamlcdmfm)
 
-然后导入仓库中的**[ENV.json](https://github.com/IOTQQ/IOTQQ/blob/master/ENV.json)**和[**WebAPI.json**](https://github.com/IOTQQ/IOTQQ/blob/master/WebAPi.json) 
+然后导入仓库中的[**ENV.json**](https://github.com/IOTQQ/IOTQQ/blob/master/ENV.json)和[**WebAPI.json**](https://github.com/IOTQQ/IOTQQ/blob/master/WebAPi.json) 
 
 详细操作:
 
