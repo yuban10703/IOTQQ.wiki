@@ -86,6 +86,18 @@ json:
 }
 ```
 
+**好友:**
+
+![image-20200626165013474](https://cdn.jsdelivr.net/gh/yuban10703/BlogImgdata/img/20200626165013.png)
+
+**群聊:**
+
+![image-20200626165713490](https://cdn.jsdelivr.net/gh/yuban10703/BlogImgdata/img/20200626165713.png)
+
+**临时会话:**
+
+
+
 ------
 
 ### 发送图片消息
@@ -119,6 +131,18 @@ json:
   "flashPic":true #闪照:仅群聊可用
 }
 ```
+
+**好友:**
+
+![image-20200626165319585](https://cdn.jsdelivr.net/gh/yuban10703/BlogImgdata/img/20200626165319.png)
+
+**群聊:**
+
+![image-20200626165446969](https://cdn.jsdelivr.net/gh/yuban10703/BlogImgdata/img/20200626165447.png)
+
+**临时会话:**
+
+
 
 **ps:**
 
