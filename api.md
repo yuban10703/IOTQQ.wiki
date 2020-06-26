@@ -8,13 +8,13 @@ api不能频繁访问(大于一秒一次),不然会返回错误...
 
 
 
-> 关于请求信息中的sendToType:
+**关于请求信息中的sendToType:**
 
-> 为1时为好友会话,这时的toUser为对方的QQ号,groupid保持0就行
->
-> 为2时是群聊,这时的toUser为群号,groupid填不填貌似都可以
->
-> 为3时是临时会话,这时的toUser为对方的QQ号,groupid为发起临时会话的群号
+**为1时为好友会话,这时的toUser为对方的QQ号,groupid保持0就行**
+
+**为2时是群聊,这时的toUser为群号,groupid填不填貌似都可以**
+
+**为3时是临时会话,这时的toUser为对方的QQ号,groupid为发起临时会话的群号**
 
 ------
 
