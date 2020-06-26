@@ -10,3 +10,8 @@
 * **[发送文字消息](https://github.com/yuban10703/IOTQQ/wiki/api#%E5%8F%91%E9%80%81%E6%96%87%E5%AD%97%E6%B6%88%E6%81%AF)**
 * [**发送图片消息**](https://github.com/yuban10703/IOTQQ/wiki/api#%E5%8F%91%E9%80%81%E5%9B%BE%E7%89%87%E6%B6%88%E6%81%AF)
 
+## 其他
+
+- **相关文章**
+- **相关项目**
+
