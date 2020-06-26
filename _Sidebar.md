@@ -6,7 +6,7 @@
 ## [WEBAPI](https://github.com/yuban10703/IOTQQ/wiki/webapi)
 
 * **[API相关](https://github.com/yuban10703/IOTQQ/wiki/webapi#api%E7%9A%84%E4%BD%BF%E7%94%A8%E7%AE%80%E4%BB%8B)**
-* **[API调试插件](https://github.com/yuban10703/IOTQQ/wiki/webapi#api%E8%B0%83%E8%AF%95)**
+* **API[调试插件](https://github.com/yuban10703/IOTQQ/wiki/api%E8%B0%83%E8%AF%95%E6%8F%92%E4%BB%B6)**
 * **[发送文字消息](https://github.com/yuban10703/IOTQQ/wiki/%E5%8F%91%E9%80%81%E6%96%87%E5%AD%97%E6%B6%88%E6%81%AF)**
 * **[发送图片消息](https://github.com/yuban10703/IOTQQ/wiki/%E5%8F%91%E9%80%81%E5%9B%BE%E7%89%87%E6%B6%88%E6%81%AF)**
 * **[撤回消息](https://github.com/yuban10703/IOTQQ/wiki/%E6%92%A4%E5%9B%9E%E6%B6%88%E6%81%AF)(待补充)**
